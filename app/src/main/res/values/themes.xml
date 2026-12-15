@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.ArashVPN" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/arash_blue</item>
+        <item name="colorSecondary">@color/arash_emerald</item>
+        <item name="android:colorBackground">@color/arash_bg</item>
+        <item name="android:windowBackground">@color/arash_bg</item>
+        <item name="android:statusBarColor">@color/arash_bg</item>
+        <item name="android:navigationBarColor">@color/arash_bg</item>
+    </style>
+</resources>

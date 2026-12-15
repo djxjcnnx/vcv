@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Arash vpn</string>
+    <string name="notif_channel_name">سرویس اتصال Arash vpn</string>
+    <string name="notif_connected_title">Arash vpn متصل شد</string>
+</resources>

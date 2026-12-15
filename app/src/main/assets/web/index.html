@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Arash vpn</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="glow glow-blue"></div>
+  <div class="glow glow-green"></div>
+
+  <main class="wrap">
+    <header class="card top-bar">
+      <div class="brand">
+        <div class="logo-box">🏹</div>
+        <div>
+          <h1>Arash vpn</h1>
+          <p class="sub">اتصال مستقیم بدون نیاز به وارد کردن کانفیگ</p>
+        </div>
+      </div>
+      <div class="badge" id="connBadge">
+        <span class="dot" id="statusDot"></span>
+        <span id="connStatusText">قطع شده</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="row-head">
+        <h2>انتخاب لوکیشن</h2>
+        <span class="ping-pill" id="pingDisplay">پینگ: -- ms</span>
+      </div>
+
+      <div class="region-chips" id="regionChips"></div>
+
+      <div class="endpoint-meta" id="endpointMeta">لوکیشن انتخاب‌شده: بریتانیا</div>
+    </section>
+
+    <section class="card">
+      <div class="bow-box">
+        <svg class="bow-svg" viewBox="0 0 600 130">
+          <defs>
+            <linearGradient id="bowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="100%" stop-color="#34d399" />
+            </linearGradient>
+          </defs>
+          <path d="M 85 20 Q 125 65 85 110" fill="none" stroke="url(#bowGrad)" stroke-width="6" stroke-linecap="round" />
+          <polyline id="bowString" points="85,20 85,65 85,110" fill="none" stroke="#a7f3d0" stroke-width="2.2" />
+          <g id="arrowGroup" transform="translate(0, 0)">
+            <line x1="85" y1="65" x2="185" y2="65" stroke="url(#bowGrad)" stroke-width="4" stroke-linecap="round" />
+            <polygon points="200,65 180,56 184,65 180,74" fill="#38bdf8" />
+          </g>
+          <circle id="targetRing" cx="520" cy="65" r="20" fill="rgba(16,185,129,0.12)" stroke="#34d399" stroke-width="2.5" stroke-dasharray="6,4" />
+          <circle cx="520" cy="65" r="5" fill="#38bdf8" />
+        </svg>
+        <p class="banner" id="actionBanner">آماده اتصال با Arash vpn</p>
+      </div>
+
+      <div class="btn-grid">
+        <button type="button" class="btn btn-primary" id="connectBtn">اتصال (Arash vpn)</button>
+        <button type="button" class="btn btn-outline" id="pingBtn">تست پینگ</button>
+        <button type="button" class="btn btn-danger" id="disconnectBtn" disabled>قطع اتصال</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
